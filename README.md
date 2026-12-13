@@ -56,27 +56,27 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned alot about the Scanner and how to format text in Java.
 - **What was hard, and what helped:** Surprisingly, the BMI Check activity. I was having difficulty with it at first because the concepts were new to me.
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [link to the file](/01-Java-Basics/Samal Day Trip Budget (Hard)/Binan.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned  the differences between if-else ladders, do-while, switch case, etc.
 - **What was hard, and what helped:** Do-while was a difficult concept for me to grasp but I eventually figured it out by differentiating it from other control structures.
-- **My best program here:** [link to the file](02-Control-Structures)
+- **My best program here:** [link to the file](/02-Control-Structures/Nested Loops, break and continue/PE Workout Counter/Binan.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to use methods and arrays and apply them to my own  projects.
 - **What was hard, and what helped:** The Hands-On Activity was a bit confusing at first but with a bit of trial and error I was able to solve the activity.
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [link to the file](/03-Methods-and-Arrays/Grade Classificiation/Binan.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to write a class and how to create objects.
 - **What was hard, and what helped:** The School Coop Item was the only activity but it was fairly confusing. With a bit of help from my teacher and my friends I was able to solve it.
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [link to the file](/04-Classes-and-Objects/School Coop Item/CoopItem.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned what extends and super does.
 - **What was hard, and what helped:** School Coop Item Activity was the only activity as well but this was probably the most confusing topic for me. I tried my best to understand and will continue to study it to have full understanding.
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [link to the file](/05-Inheritance/School Coop Item (Inheritance))
 
 ---
 
